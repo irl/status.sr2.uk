@@ -1,8 +1,8 @@
 ---
 title: Nominet planned maintenance
 date: 2026-11-30 04:00:00
-resolved: false
-# resolvedWhen: 2026-11-30 08:00:00
+resolved: true
+resolvedWhen: 2026-11-30 08:00:00
 # Possible severity levels: down, disrupted, notice
 severity: notice
 informational: true
