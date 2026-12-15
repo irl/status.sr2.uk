@@ -10,7 +10,12 @@ affected:
   - Link Helpdesks
 section: issue
 ---
+*Update* - Hi, as we aim to restore Whatsapp and Signal as soon as possible, we are temporarily disabling user registration, 
+and as a preventative measure we will be disabling all non-organisational user accounts. 
+All users will have to re-verify their accounts when logging back into the helpdesk.
+Please contact us to have your account re-enabled if you have any issues logging in.
 
+---
 *Update* - We have identified a bug that allows an unauthenticated user to complete a flow
 that allows them to create messages that appear to come from Signal and WhatsApp.
 There is no evidence that the unauthenticated user can access or exfiltrate any helpdesk data,
